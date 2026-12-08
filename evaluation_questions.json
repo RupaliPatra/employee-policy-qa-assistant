@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Who should I contact if I'm sick?",
+    "expected_section": "attendance-reporting-an-absence",
+    "key_facts": ["contact their manager", "as soon as possible"],
+    "expected_fallback": false
+  },
+  {
+    "question": "I'm ill and can't work today. Who do I tell?",
+    "expected_section": "leave-sick-leave",
+    "key_facts": ["notify their manager", "as soon as possible"],
+    "expected_fallback": false
+  },
+  {
+    "question": "When should I tell my manager that I will be absent?",
+    "expected_section": "attendance-reporting-an-absence",
+    "key_facts": ["as soon as possible", "before their normal start time"],
+    "expected_fallback": false
+  },
+  {
+    "question": "What should I do if my sickness absence continues?",
+    "expected_section": "attendance-reporting-an-absence",
+    "key_facts": ["check in with their manager each day"],
+    "expected_fallback": false
+  },
+  {
+    "question": "How far ahead do I request vacation?",
+    "expected_section": "leave-requesting-time-off",
+    "key_facts": ["five working days in advance", "manager confirms approval"],
+    "expected_fallback": false
+  },
+  {
+    "question": "Can I book travel before my manager approves my leave?",
+    "expected_section": "leave-requesting-time-off",
+    "key_facts": ["approval before the employee books travel"],
+    "expected_fallback": false
+  },
+  {
+    "question": "How often can I work from home?",
+    "expected_section": "remote-work-working-remotely",
+    "key_facts": ["up to three days per week", "manager's agreement"],
+    "expected_fallback": false
+  },
+  {
+    "question": "What are the rules when I'm working remotely?",
+    "expected_section": "remote-work-working-remotely",
+    "key_facts": ["keep their calendar current", "reachable during their agreed working hours"],
+    "expected_fallback": false
+  },
+  {
+    "question": "Will the company pay for my home office chair?",
+    "expected_section": "remote-work-home-office-equipment",
+    "key_facts": ["personal home-office furniture are not reimbursed"],
+    "expected_fallback": false
+  },
+  {
+    "question": "What do I need to include with an expense claim?",
+    "expected_section": "expenses-submitting-a-claim",
+    "key_facts": ["itemised receipt", "business purpose, date, and amount"],
+    "expected_fallback": false
+  },
+  {
+    "question": "How long do I have to submit a work expense?",
+    "expected_section": "expenses-submitting-a-claim",
+    "key_facts": ["within 30 days of the purchase"],
+    "expected_fallback": false
+  },
+  {
+    "question": "Which business expenses can be reimbursed?",
+    "expected_section": "expenses-approved-work-expenses",
+    "key_facts": ["business travel", "approved client meals", "required work supplies"],
+    "expected_fallback": false
+  },
+  {
+    "question": "What should happen during my first week?",
+    "expected_section": "onboarding-first-week",
+    "key_facts": ["meet their manager on the first day", "complete the required orientation"],
+    "expected_fallback": false
+  },
+  {
+    "question": "How often should I meet my manager during probation?",
+    "expected_section": "onboarding-probation-check-ins",
+    "key_facts": ["at least once each month", "first three months"],
+    "expected_fallback": false
+  },
+  {
+    "question": "Does the company reimburse gym memberships?",
+    "expected_section": null,
+    "key_facts": [],
+    "expected_fallback": true
+  },
+  {
+    "question": "Can I claim for a streaming service subscription?",
+    "expected_section": null,
+    "key_facts": [],
+    "expected_fallback": true
+  },
+  {
+    "question": "How much is the annual performance bonus?",
+    "expected_section": null,
+    "key_facts": [],
+    "expected_fallback": true
+  },
+  {
+    "question": "Does the company provide pet insurance?",
+    "expected_section": null,
+    "key_facts": [],
+    "expected_fallback": true
+  },
+  {
+    "question": "What is the budget for a personal vacation?",
+    "expected_section": null,
+    "key_facts": [],
+    "expected_fallback": true
+  },
+  {
+    "question": "Can I bring my dog to the office?",
+    "expected_section": null,
+    "key_facts": [],
+    "expected_fallback": true
+  }
+]
