@@ -1,5 +1,12 @@
 {
+  "verified_at_utc": "2026-12-08T14:04:00Z",
   "question_count": 20,
+  "offline_checks": {
+    "status": "passed",
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 6,
+    "failed": 0
+  },
   "retrieval": {
     "status": "not_run",
     "error": "DATABASE_URL is missing. Set it in your environment or .env file.",
@@ -10,9 +17,6 @@
   },
   "live_answer_evaluation": {
     "status": "not_run",
-    "reason": "Pass --with-api to run live answer checks."
-  },
-  "automated_mocked_checks": {
-    "status": "run separately with: python -m unittest discover -s tests -v"
+    "reason": "OPENAI_API_KEY is not configured; no live API calls were made."
   }
 }
